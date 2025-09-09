@@ -195,7 +195,7 @@ This data is made available under the [CC BY 4.0](./LICENSE.md) by the [Research
 ## Credits
 
 Data collection was a joint effort of:
-* Henri ter Hofte · [@henriterhofte](https://github.com/henriterhofte) · Twitter [@HeNRGi](https://twitter.com/HeNRGi)
+* Henri ter Hofte · [@henriterhofte](https://github.com/henriterhofte)
 * Nick van Ravenzwaaij · [@n-vr](https://github.com/n-vr)
 * Engbert Nijboer
  
